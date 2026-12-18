@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Brunch Jeunesse – Édition 2</title>
+    <meta
+      name="description"
+      content="Invitation au Brunch Jeunesse Édition 2, le 26 décembre 2026 à Abobo, Abidjan."
+    />
+    <meta name="theme-color" content="#3B2314" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,600;1,500&family=Cinzel:wght@500;600&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- ============================================================
+     ✏️  TEXTES À MODIFIER : tout se change ici, en haut du fichier
+     ============================================================ -->
+  </head>
+
+  <body class="verrouille">
+    <!-- Ouverture -->
+    <div id="ouverture" role="dialog" aria-label="Invitation">
+      <div class="scene">
+        <div class="enveloppe" id="env">
+          <div class="carte">
+            <div class="script" data-t="nom"></div>
+            <div class="inter" data-t="dateTexte"></div>
+          </div>
+          <div class="devant"></div>
+          <div class="rabat" id="rabat"></div>
+          <div class="cachet" data-t="initiales"></div>
+        </div>
+      </div>
+      <button class="btn" id="ouvrir" data-t="boutonOuvrir"></button>
+    </div>
+
+    <main>
+      <section id="accueil">
+        <div
+          class="fond"
+          style="background-image: url(&quot;photos/accueil.jpg&quot;)"
+        ></div>
+        <div class="accueil-in">
+          <h1 class="script"><span data-t="nom"></span></h1>
+          <p class="edition" data-t="edition"></p>
+          <p class="phrase" data-t="accueilPhrase"></p>
+          <p class="date inter">
+            <span data-t="dateTexte"></span> · <span data-t="heure"></span>
+          </p>
+          <div class="compte" id="compte" aria-live="off">
+            <div><b id="cj">0</b><span>jours</span></div>
+            <div><b id="ch">0</b><span>heures</span></div>
+            <div><b id="cm">0</b><span>minutes</span></div>
+            <div><b id="cs">0</b><span>secondes</span></div>
+          </div>
+        </div>
+        <div class="defile"></div>
+      </section>
+
+      <section id="inspiration">
+        <div class="contenu">
+          <h2 class="titre-section words" id="t-insp"></h2>
+          <div class="frise" id="frise"><div class="trait"></div></div>
+        </div>
+      </section>
+
+      <section id="galerie">
+        <h2 class="titre-section words" id="t-gal"></h2>
+        <div class="photos" id="photos"></div>
+      </section>
+
+      <section id="programme">
+        <div class="contenu">
+          <h2 class="titre-section words" id="t-prog"></h2>
+          <div id="moments"></div>
+        </div>
+      </section>
+
+      <section id="lieu">
+        <div class="contenu">
+          <h2 class="titre-section words" id="t-lieu"></h2>
+          <h3 class="apparait" id="lieu-nom"></h3>
+          <p class="adresse apparait" id="lieu-adr"></p>
+          <iframe
+            class="carte-maps apparait"
+            id="carte"
+            title="Carte du lieu"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <a
+            class="btn apparait"
+            id="itineraire"
+            target="_blank"
+            rel="noopener"
+          ></a>
+        </div>
+      </section>
+
+      <section id="tenue">
+        <div class="contenu">
+          <h2 class="titre-section words" id="t-tenue"></h2>
+          <p class="apparait" id="tenue-txt"></p>
+          <div class="pastilles apparait" id="pastilles"></div>
+        </div>
+      </section>
+
+      <section id="presence">
+        <div class="contenu">
+          <h2 class="titre-section words" id="t-pres"></h2>
+          <p class="apparait" id="pres-txt"></p>
+          <a
+            class="btn apparait"
+            id="pres-btn"
+            target="_blank"
+            rel="noopener"
+          ></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="merci apparait" data-t="pied"></p>
+      <div class="ini apparait" data-t="initiales"></div>
+      <p class="hash inter apparait" data-t="hashtag"></p>
+    </footer>
+  </body>
+  <script src="main.js"></script>
+</html>
