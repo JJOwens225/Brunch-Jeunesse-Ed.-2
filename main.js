@@ -45,7 +45,7 @@ const CONFIG = {
   galerieTitre: "Galerie",
   galerie: [
     "photos/photo-1.jpeg",
-    "photos/photo-2.jpeg",
+    "photos/photo-5.jpeg",
     "photos/photo-3.jpeg",
     "photos/photo-4.jpeg",
   ],
